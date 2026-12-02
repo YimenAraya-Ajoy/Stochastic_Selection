@@ -1,0 +1,32 @@
+\begin{threeparttable}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{ll}
+\toprule
+\multicolumn{2}{l}{A. Gaussian model} \\
+\midrule
+Mean log-fitness at optimum, $\bar\alpha$ & $-$0.39 ($-$0.55, $-$0.22) \\
+Mean optimum, $\bar\theta$ (eggs) & 9.54 (8.82, 10.44) \\
+Stabilising selection, $\gamma$ (eggs$^{-2}$) & 0.045 (0.030, 0.061) \\
+Optimum shift with laying date, $\delta$ (eggs day$^{-1}$) & $-$0.138 ($-$0.237, $-$0.063) \\
+Variance of $\alpha_t$, $V_\alpha$ & 0.262 (0.171, 0.429) \\
+Variance of $\theta_t$, $V_\theta$ (eggs$^2$) & 2.42 (0.92, 5.86) \\
+Correlation of $\alpha_t$ and $\theta_t$ & 0.72 (0.43, 0.90) \\
+Covariance of $\alpha_t$ and $\theta_t$, $C_{\alpha\theta}$ & 0.56 (0.26, 1.14) \\
+Laying date (day$^{-1}$) & $-$0.047 ($-$0.058, $-$0.036) \\
+Laying date$^2$ (day$^{-2}$) & $-$0.0010 ($-$0.0015, $-$0.0005) \\
+Density & $-$0.176 ($-$0.291, $-$0.054) \\
+SD among years: laying date (day$^{-1}$) & 0.030 (0.021, 0.041) \\
+Negative binomial shape, $\phi$ & 2.55 (2.21, 2.98) \\
+\midrule
+\multicolumn{2}{l}{B. Convergence diagnostics} \\
+\midrule
+Largest $\hat R$ & 1.003, 1.007, 1.003, 1.020, 1.003 \\
+Smallest bulk effective sample size & 703, 586, 847, 420, 717 \\
+Smallest tail effective sample size & 1256, 1529, 1737, 900, 1715 \\
+Divergent transitions & 0, 0, 1, 0, 0 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\footnotesize
+\item[] \textit{Note:} Posterior medians with 95\% credible intervals, in eggs and days. Equation~\ref{eq:gaussian} is in section~\ref{sec:models}. Convergence diagnostics are reported in the following model order: log-linear, within-year, relative-fitness, Gaussian and tracking. Diagnostics are summarised over all parameters of each model.
+\end{tablenotes}
+\end{threeparttable}

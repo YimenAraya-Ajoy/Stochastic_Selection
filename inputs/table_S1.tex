@@ -1,0 +1,46 @@
+\begin{threeparttable}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llll}
+\toprule
+ & Log-linear & Within-year & Relative fitness \\
+\midrule
+Intercept & $-$0.466 & $-$0.450 & 1.034 \\
+ & ($-$0.613, $-$0.314) & ($-$0.620, $-$0.288) & (0.998, 1.070) \\[3pt]
+Clutch size & 0.083 & 0.079 & 0.070 \\
+ & (0.028, 0.133) & (0.029, 0.126) & (0.027, 0.113) \\[3pt]
+Clutch size$^2$ & $-$0.070 & $-$0.082 & $-$0.057 \\
+ & ($-$0.094, $-$0.047) & ($-$0.107, $-$0.059) & ($-$0.078, $-$0.037) \\[3pt]
+Laying date & $-$0.375 & $-$0.373 & $-$0.365 \\
+ & ($-$0.490, $-$0.263) & ($-$0.491, $-$0.266) & ($-$0.454, $-$0.277) \\[3pt]
+Laying date$^2$ & $-$0.122 & $-$0.122 & $-$0.003 \\
+ & ($-$0.166, $-$0.080) & ($-$0.166, $-$0.081) & ($-$0.031, 0.026) \\[3pt]
+Clutch size $\times$ laying date & $-$0.096 & $-$0.098 & $-$0.082 \\
+ & ($-$0.153, $-$0.037) & ($-$0.157, $-$0.040) & ($-$0.132, $-$0.033) \\[3pt]
+Density & $-$0.165 & $-$0.191 & 0.002 \\
+ & ($-$0.275, $-$0.047) & ($-$0.318, $-$0.059) & ($-$0.028, 0.032) \\[3pt]
+SD among years: intercept & 0.482 & 0.501 & --- \\
+ & (0.389, 0.620) & (0.402, 0.636) &  \\[3pt]
+SD among years: clutch size & 0.122 & 0.095 & 0.075 \\
+ & (0.070, 0.181) & (0.048, 0.151) & (0.025, 0.127) \\[3pt]
+SD among years: laying date & 0.332 & 0.327 & 0.232 \\
+ & (0.254, 0.441) & (0.246, 0.434) & (0.169, 0.319) \\[3pt]
+Correlation: intercept, clutch size & 0.739 & 0.649 & --- \\
+ & (0.387, 0.947) & (0.218, 0.933) &  \\[3pt]
+Correlation: intercept, laying date & 0.596 & 0.512 & --- \\
+ & (0.314, 0.795) & (0.202, 0.735) &  \\[3pt]
+Correlation: clutch size, laying date & 0.668 & 0.721 & 0.804 \\
+ & (0.267, 0.905) & (0.276, 0.951) & (0.298, 0.991) \\[3pt]
+Negative binomial shape, $\phi$ & 2.540 & 2.546 & --- \\
+ & (2.206, 2.964) & (2.209, 2.958) &  \\[3pt]
+Residual SD, $\sigma_\varepsilon$ & --- & --- & 1.569 \\
+ &  &  & (1.548, 1.590) \\[3pt]
+Clutch size predicted by Eq.~\eqref{eq:S-relfit-coefs} & --- & --- & 0.069 \\
+ &  &  & (0.025, 0.111) \\[3pt]
+Clutch size$^2$ predicted by Eq.~\eqref{eq:S-relfit-coefs} & --- & --- & $-$0.066 \\
+ &  &  & ($-$0.085, $-$0.046) \\[3pt]
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\footnotesize
+\item[] \textit{Note:} Posterior medians with 95\% credible intervals. Coefficients are on the log scale (log-linear and within-year models) or the relative-fitness scale, with clutch size and laying date in SD units; clutch size is measured from the mean over all years in the log-linear model and from the mean of each year in the other two. The predictions of Eq.~\eqref{eq:S-relfit-coefs} use the within-year model and the mean within-year variance of clutch size, 0.85 SD$^2$. Dashes: not in that model. Equations~\ref{eq:loglinear}, \ref{eq:withinyear} and~\ref{eq:relfit} are in section~\ref{sec:models}.
+\end{tablenotes}
+\end{threeparttable}

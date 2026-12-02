@@ -1,0 +1,31 @@
+\begin{threeparttable}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lllll}
+\toprule
+ & Log-linear & Gaussian & Within-year & Relative fitness \\
+\midrule
+Optimum (eggs)$^{a}$ & 1.03 & 1.06 & 0.83 & 1.06 \\
+ & (0.34, 1.87) & (0.34, 1.96) & (0.30, 1.49) & (0.42, 2.05) \\[3pt]
+SD of the optimum among years (eggs)$^{b}$ & 1.50 & 1.56 & 1.01 & --- \\
+ & (0.90, 2.42) & (0.96, 2.42) & (0.50, 1.72) &  \\[3pt]
+Negative log-fitness curvature, $\gamma$ (eggs$^{-2}$)$^{e}$ & 0.047 & 0.045 & 0.055 & --- \\
+ & (0.031, 0.062) & (0.030, 0.061) & (0.039, 0.072) &  \\[3pt]
+Arithmetic-mean optimum (eggs)$^{a,d}$ & 1.75 & 1.63 & 1.22 & --- \\
+ & (0.96, 3.14) & (0.87, 2.74) & (0.64, 2.10) &  \\[3pt]
+Arithmetic minus geometric optimum (eggs) & 0.71 & 0.56 & 0.38 & --- \\
+ & (0.30, 1.61) & (0.26, 1.14) & (0.12, 0.90) &  \\[3pt]
+Mean slope of clutch size$^{c}$ & 0.083 & 0.082 & 0.079 & 0.070 \\
+ & (0.028, 0.133) & (0.028, 0.132) & (0.029, 0.126) & (0.027, 0.113) \\[3pt]
+SD of the slope among years$^{c}$ & 0.122 & 0.121 & 0.095 & 0.075 \\
+ & (0.070, 0.181) & (0.073, 0.179) & (0.048, 0.151) & (0.025, 0.127) \\[3pt]
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\footnotesize
+\item[] \textit{Note:} Posterior medians with 95\% credible intervals. 10,453 breeding attempts, 43 years (1980--2022). Clutch size has mean 8.48 eggs and SD 1.73 eggs; slopes are per SD of clutch size, on the log scale for the first three models and on the relative-fitness scale for the fourth. Dashes: not defined for that model.
+\item[$^{a}$] Log-linear and Gaussian models: eggs above the mean clutch size over all years. Within-year model and relative-fitness regression: eggs above the mean clutch size of each year. For the relative-fitness regression, the optimum is the peak of the fitted quadratic.
+\item[$^{b}$] Within-year model: SD among years of the distance between the optimum and the mean clutch size of the year.
+\item[$^{c}$] Slope of log-fitness or relative fitness on clutch size, at the mean clutch size over all years (log-linear and Gaussian models) or at the mean clutch size of each year (within-year model and relative-fitness regression).
+\item[$^{d}$] Optimum of arithmetic mean fitness: Eq.~\eqref{eq:arithmetic_optimum} for the log-linear and within-year models; $\bar\theta + C_{\alpha\theta}$ for the Gaussian model, whose year effects $\alpha_t$ and $\theta_t$ are normally distributed (Supplement S2).
+\item[$^{e}$] The parameter $\gamma$ is the negative curvature of log-fitness. The quadratic coefficient of the relative-fitness regression is not directly comparable and is reported in Table S1.
+\end{tablenotes}
+\end{threeparttable}

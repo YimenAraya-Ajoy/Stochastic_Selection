@@ -1,0 +1,48 @@
+\begin{threeparttable}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lll}
+\toprule
+ & Constant curvature & Variable curvature \\
+\midrule
+\multicolumn{3}{l}{A. Curvature and fitness-function estimates} \\
+\midrule
+Mean curvature, $\mathbb E_t[\gamma_t]$ (eggs$^{-2}$) & 0.047 & 0.048 \\
+ & (0.031, 0.062) & (0.031, 0.066) \\[3pt]
+SD of $\gamma_t$ among years (eggs$^{-2}$) & 0.000 & 0.013 \\
+ & (0.000, 0.000) & (0.001, 0.038) \\[3pt]
+Probability of $\gamma_t\leq 0$ & 0.000 & 0.000 \\
+ & (0.000, 0.000) & (0.000, 0.114) \\[3pt]
+Geometric-mean optimum (eggs)$^{a}$ & 1.03 & 1.04 \\
+ & (0.34, 1.88) & (0.36, 1.90) \\[3pt]
+Arithmetic-mean optimum (eggs)$^{a}$ & 1.75 & 1.75 \\
+ & (0.96, 3.14) & (0.94, 12.52) \\[3pt]
+Arithmetic minus geometric optimum (eggs) & 0.71 & 0.68 \\
+ & (0.30, 1.61) & (0.27, 11.57) \\[3pt]
+Mean slope of log-fitness$^{b}$ & 0.083 & 0.086 \\
+ & (0.028, 0.133) & (0.033, 0.140) \\[3pt]
+SD of annual log-fitness slopes$^{b}$ & 0.122 & 0.124 \\
+ & (0.070, 0.181) & (0.077, 0.184) \\[3pt]
+Slope of log arithmetic mean fitness$^{b}$ & 0.126 & 0.128 \\
+ & (0.075, 0.187) & (0.074, 0.193) \\[3pt]
+Slope of covariance penalty$^{b}$ & 0.042 & 0.040 \\
+ & (0.018, 0.081) & (0.017, 0.080) \\[3pt]
+Temporal variance in log-fitness$^{b}$ & 0.232 & 0.228 \\
+ & (0.152, 0.385) & (0.148, 0.377) \\[3pt]
+Geometric optimum at boundary (\%) & 0.0 & 0.0 \\
+Arithmetic optimum at boundary (\%) & 0.0 & 8.8 \\
+\midrule
+\multicolumn{3}{l}{B. Convergence diagnostics} \\
+\midrule
+Largest $\hat R$ & 1.003 & 1.005 \\
+Smallest bulk effective sample size & 703 & 713 \\
+Smallest tail effective sample size & 1256 & 1091 \\
+Divergent transitions & 0 & 0 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\footnotesize
+\item[] \textit{Note:} Posterior medians with 95\% credible intervals. Both models use negative binomial errors and the same covariates; Eq.~\eqref{eq:variable_curvature} allows annual curvature to vary. Positive $\gamma_t$ indicates stabilising selection. The probability of non-negative log-fitness curvature is calculated over the distribution of year effects for each posterior draw. The SD of curvature is zero in the constant-curvature model by assumption.
+\item[$^{a}$] Displacement from the overall mean clutch size (8.48 eggs). Optima are evaluated on a 0.01-egg grid over the observed range (2--21 eggs). Boundary percentages are the proportions of posterior draws with a maximum at either end. The geometric-mean optimum approximates the long-run optimum for a population concentrated at its mean.
+\item[$^{b}$] Evaluated at the overall mean clutch size, mean annual laying date and mean density. Slopes are per SD of clutch size.
+\item[] The covariance penalty uses the approximation that population fitness equals fitness at the mean phenotype.
+\end{tablenotes}
+\end{threeparttable}
